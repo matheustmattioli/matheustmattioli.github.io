@@ -11,6 +11,13 @@ contact_note: >
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Personal website of Matheus Teixeira Mattioli, MSc student in Computer Science at UFSCar (LaSID), working on compact vision-language models for medical imaging.
 footer_text: >
+  <br>
+  <a href="mailto:matheus.mattioli@estudante.ufscar.br">Email</a> ·
+  <a href="https://orcid.org/0009-0008-8835-3201" target="_blank">ORCID</a> ·
+  <a href="http://lattes.cnpq.br/0722374836648664" target="_blank">Lattes</a> ·
+  <a href="https://github.com/matheustmattioli" target="_blank">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/matheus-mattioli-b2727718b" target="_blank">LinkedIn</a>
+  <br>
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: computer vision, vision-language models, medical visual question answering, parameter-efficient fine-tuning, UFSCar, LaSID # add your own keywords or leave empty
@@ -95,7 +102,7 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
