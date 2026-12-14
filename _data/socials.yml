@@ -1,0 +1,10 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: matheus.mattioli@estudante.ufscar.br # your email address
+orcid_id: 0009-0008-8835-3201 # your ORCID ID
+# scholar_userid: YOUR_SCHOLAR_ID # your Google Scholar ID (the "user=" part of your profile URL)
+lattes_id: "0722374836648664" # your Lattes CV ID
+github_username: matheustmattioli # your GitHub user name
+linkedin_username: matheus-mattioli-b2727718b # your LinkedIn user name
+cv_pdf: /assets/rendercv/rendercv_output/Matheus_Teixeira_Mattioli_CV.pdf # created by the "Render a CV" GitHub Action

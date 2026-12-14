@@ -1,0 +1,11 @@
+github_users:
+  - matheustmattioli
+
+repo_description_lines_max: 2
+
+github_repos:
+  - matheustmattioli/benchmark-medvlm
+  - matheustmattioli/medvqa-mediaeval
+  - matheustmattioli/ic-cvrp-heuristic
+  - matheustmattioli/ic-multi-obj-gvrp
+  - matheustmattioli/ic-tspd

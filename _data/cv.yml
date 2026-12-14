@@ -1,0 +1,117 @@
+cv:
+  name: Matheus Teixeira Mattioli
+  headline: MSc Student in Computer Science · UFSCar · LaSID
+  email: matheus.mattioli@estudante.ufscar.br
+  location: São Carlos, SP, Brazil
+  website: https://matheustmattioli.github.io
+
+  social_networks:
+    - network: ORCID
+      username: 0009-0008-8835-3201
+    - network: GitHub
+      username: matheustmattioli
+    - network: LinkedIn
+      username: matheus-mattioli-b2727718b
+
+  sections:
+    Education:
+      - institution: Federal University of São Carlos (UFSCar)
+        location: São Carlos, SP, Brazil
+        url: https://www.ufscar.br/
+        area: Computer Science
+        degree: MSc
+        start_date: 2025
+        end_date: present
+        highlights:
+          - "Research topic: lightweight deep learning models for Medical Visual Question Answering."
+          - "Advisor: Prof. Jurandy Almeida. Intelligent Systems and Data Science Laboratory (LaSID)."
+          - "Scholarship: São Paulo Research Foundation (FAPESP)."
+
+      - institution: Federal University of São Carlos (UFSCar)
+        location: São Carlos, SP, Brazil
+        url: https://www.ufscar.br/
+        area: Computer Science
+        degree: BSc
+        start_date: 2019
+        end_date: 2023
+        highlights:
+          - "Undergraduate research (FAPESP scholarship) on heuristics for vehicle routing problems."
+
+    Experience:
+      - company: Magalu Cloud (Luizalabs)
+        position: Software Engineer
+        location: Brazil
+        start_date: 2023
+        end_date: 2026
+        highlights:
+          - "Built cloud platform APIs with Python/FastAPI and PostgreSQL."
+          - "Developed API gateway (Kong) plugins in Go and Lua for authentication, rate limiting and observability."
+          - "Worked with Kubernetes, Docker, Envoy, ArgoCD and GitLab CI."
+
+      - company: FAI-UFSCar, in partnership with Luizalabs
+        position: Research Scholarship Holder
+        location: São Carlos, SP, Brazil
+        start_date: 2023-05
+        end_date: 2023-09
+        highlights:
+          - "Research and development of data-center technologies using virtualization."
+
+      - company: Federal University of São Carlos (UFSCar)
+        position: Undergraduate Researcher (FAPESP scholarship)
+        location: São Carlos, SP, Brazil
+        start_date: 2020-08
+        end_date: 2023-01
+        highlights:
+          - "Heuristics and metaheuristics (GRASP, VND/VNS) for capacitated and green vehicle routing problems."
+
+    Publications:
+      - title: "Domain-Specific Encoders Don't Always Win: Parameter-Efficient Adaptation of Compact VLMs to Medical Imaging"
+        authors:
+          - "***Matheus Mattioli***"
+          - Jurandy Almeida
+        journal: "Iberoamerican Congress on Pattern Recognition (CIARP 2026), Springer LNCS vol. 17168, pp. 345–360"
+        publisher: "Matheus Mattioli, Jurandy Almeida. CIARP 2026, Springer LNCS vol. 17168, pp. 345–360"
+        date: 2026
+        doi: 10.1007/978-3-032-43214-8_24
+        url: https://doi.org/10.1007/978-3-032-43214-8_24
+
+      - title: "Spanning Cover Inequalities for the Capacitated Vehicle Routing Problem"
+        authors:
+          - Guilherme G. Arcencio
+          - "***Matheus T. Mattioli***"
+          - Pedro H. D. B. Hokama
+          - Mário César San Felice
+        journal: "VI Theory of Computation Meeting (ETC 2021), CSBC, pp. 86–89"
+        publisher: "Guilherme G. Arcencio, Matheus T. Mattioli, Pedro H. D. B. Hokama, Mário César San Felice. ETC 2021 (CSBC), pp. 86–89. Best Paper award."
+        date: 2021
+        doi: 10.5753/etc.2021.16387
+        url: https://doi.org/10.5753/etc.2021.16387
+
+    Awards:
+      - title: "Distinctive Mention, MediaEval 2026 Medico task"
+        authors:
+          - MediaEval 2026
+        awarder: MediaEval 2026
+        date: 2026
+        summary: "Medical Visual Question Answering on gastrointestinal images (Kvasir-VQA-x1)."
+
+      - title: "Best Paper, VI Theory of Computation Meeting (ETC)"
+        authors:
+          - "Brazilian Computer Society (SBC), CSBC 2021"
+        awarder: "Brazilian Computer Society (SBC), CSBC 2021"
+        date: 2021
+        summary: "Spanning Cover Inequalities for the Capacitated Vehicle Routing Problem."
+
+    Skills:
+      - name: Machine learning
+        keywords: "Python, PyTorch, Hugging Face Transformers, PEFT, Accelerate, Weights & Biases"
+        summary: "Python, PyTorch, Hugging Face Transformers, PEFT, Accelerate, Weights & Biases"
+      - name: Software
+        keywords: "Poetry, pytest, Git, Linux, Docker, Kubernetes, Go, C++, LaTeX"
+        summary: "Poetry, pytest, Git, Linux, Docker, Kubernetes, Go, C++, LaTeX"
+
+    Languages:
+      - name: Portuguese
+        summary: Native
+      - name: English
+        summary: Advanced

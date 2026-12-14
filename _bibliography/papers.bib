@@ -1,0 +1,40 @@
+---
+---
+
+@inproceedings{mattioli2026domain,
+  abbr        = {CIARP},
+  bibtex_show = {true},
+  title       = {Domain-Specific Encoders Don't Always Win: Parameter-Efficient Adaptation of Compact {VLMs} to Medical Imaging},
+  author      = {Mattioli, Matheus and Almeida, Jurandy},
+  booktitle   = {Progress in Pattern Recognition, Image Analysis, Computer Vision, and Applications (CIARP 2026)},
+  editor      = {Bustio-Mart{\'i}nez, L{\'a}zaro and Hern{\'a}ndez-Garc{\'i}a, Ruber and Trujillo-Fern{\'a}ndez, Felipe Antonio},
+  series      = {Lecture Notes in Computer Science},
+  volume      = {17168},
+  pages       = {345--360},
+  publisher   = {Springer, Cham},
+  year        = {2027},
+  doi         = {10.1007/978-3-032-43214-8_24},
+  html        = {https://doi.org/10.1007/978-3-032-43214-8_24},
+  code        = {https://github.com/matheustmattioli/benchmark-medvlm},
+  abstract    = {Medical Visual Question Answering (Med-VQA) requires vision-language models (VLMs) capable of jointly reasoning over clinical images and medical language, yet training specialized medical VLMs remains computationally expensive. This work investigates two complementary questions for adapting compact (approx. 2B-parameter) VLMs under constrained computational budgets: whether replacing a general-purpose vision encoder with a medically specialized one improves downstream performance, and how different parameter-efficient fine-tuning (PEFT) strategies affect adaptation to medical domains. To study the effect of domain-specific visual representations, we perform a controlled encoder replacement experiment on Granite Vision 3.2-2B, leveraging its modular LLaVA-Next architecture to replace the original SigLIP encoder with PubMed-CLIP and MedCLIP through a trainable DimAdapter. Across a combined benchmark composed of SLAKE, VQA-MED, Path-VQA, and VQA-RAD, we find that medically pre-trained vision encoders consistently underperform the original SigLIP encoder, suggesting that lightweight adapter-based alignment is insufficient to reconcile domain-specific visual representations with frozen multimodal decoders. We further compare LoRA, DoRA, and AdaLoRA across three compact VLMs. The results show that the choice of base architecture has a larger impact on Med-VQA performance than the choice of PEFT strategy: SmolVLM2-2.2B and Qwen2-VL-2B substantially outperform all Granite variants, with SmolVLM2+LoRA achieving the highest exact-match accuracy (54.4%) and Qwen2-VL offering the best accuracy-efficiency trade-off. However, evaluation on the gastrointestinal benchmark Kvasir-VQA-x1 reverses this ranking, with Granite Vision+LoRA outperforming SmolVLM2 on all metrics, indicating that the optimal compact VLM strongly depends on the target medical domain.},
+  selected    = {true}
+}
+
+@inproceedings{arcencio2021spanning,
+  abbr        = {ETC},
+  bibtex_show = {true},
+  title       = {Spanning Cover Inequalities for the Capacitated Vehicle Routing Problem},
+  author      = {Arcencio, Guilherme G. and Mattioli, Matheus T. and Hokama, Pedro H. D. B. and San Felice, M{\'a}rio C{\'e}sar},
+  booktitle   = {Anais do VI Encontro de Teoria da Computa{\c{c}}{\~a}o (ETC)},
+  address     = {Evento Online},
+  publisher   = {Sociedade Brasileira de Computa{\c{c}}{\~a}o},
+  pages       = {86--89},
+  year        = {2021},
+  issn        = {2595-6116},
+  doi         = {10.5753/etc.2021.16387},
+  html        = {https://sol.sbc.org.br/index.php/etc/article/view/16387},
+  abstract    = {In the k-Minimum Spanning Subgraph problem with d-Degree Center we want to find a minimum cost spanning connected subgraph with n - 1 + k edges and at least degree d in the center vertex, with n being the number of vertices. In this paper we describe an algorithm for this problem and present correctness demonstrations which we believe are simpler than those found in the literature. A solution for the k-Minimum Spanning Subgraph problem with d-Degree can be used to formulate spanning cover inequalities for the capacitated vehicle routing problem.},
+  award       = {Best Paper award at the VI Theory of Computation Meeting (ETC), CSBC 2021.},
+  award_name  = {Best Paper},
+  selected    = {true}
+}
