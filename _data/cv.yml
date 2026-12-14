@@ -25,7 +25,7 @@ cv:
         highlights:
           - "Research topic: lightweight deep learning models for Medical Visual Question Answering."
           - "Advisor: Prof. Jurandy Almeida. Intelligent Systems and Data Science Laboratory (LaSID)."
-          - "Scholarship: São Paulo Research Foundation (FAPESP)."
+          - "FAPESP Master's scholarship, grant 2025/24680-8 (April 2026 – April 2027)."
 
       - institution: Federal University of São Carlos (UFSCar)
         location: São Carlos, SP, Brazil
@@ -35,7 +35,7 @@ cv:
         start_date: 2019
         end_date: 2023
         highlights:
-          - "Undergraduate research (FAPESP scholarship) on heuristics for vehicle routing problems."
+          - "Undergraduate research on heuristics for vehicle routing problems (FAPESP grant 2020/06103-0)."
 
     Experience:
       - company: Magalu Cloud (Luizalabs)
@@ -63,6 +63,7 @@ cv:
         end_date: 2023-01
         highlights:
           - "Heuristics and metaheuristics (GRASP, VND/VNS) for capacitated and green vehicle routing problems."
+          - "FAPESP scholarship, grant 2020/06103-0 (August 2020 – January 2023, including an extension). Supervisor: Prof. Mário César San Felice."
 
     Publications:
       - title: "Domain-Specific Encoders Don't Always Win: Parameter-Efficient Adaptation of Compact VLMs to Medical Imaging"

@@ -3,7 +3,7 @@ layout: page
 title: MediaEval 2026 Medico
 description: Medical VQA on gastrointestinal images (Kvasir-VQA-x1). Distinctive Mention.
 importance: 2
-category: vision-language models
+category: Vision-Language Models
 ---
 
 Together with Prof. Jurandy Almeida, I took part in the **Medico task of MediaEval 2026**, which evaluates

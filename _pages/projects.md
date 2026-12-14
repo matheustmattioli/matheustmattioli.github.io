@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Research projects, from medical vision-language models to vehicle routing.
 nav: true
 nav_order: 3
-display_categories: [vision-language models, combinatorial optimization]
+display_categories: [Vision-Language Models, Combinatorial Optimization]
 horizontal: false
 ---
 

@@ -1,13 +1,18 @@
 ---
 layout: page
 title: Heuristics for Vehicle Routing
-description: Undergraduate research (FAPESP) on heuristics and lower bounds for vehicle routing problems.
+description: Undergraduate research (FAPESP, concluded) on heuristics and lower bounds for vehicle routing problems.
 importance: 3
-category: combinatorial optimization
+category: Combinatorial Optimization
 related_publications: true
 ---
 
-From 2020 to 2023, I had a FAPESP undergraduate research scholarship at UFSCar to work on **vehicle routing problems (VRPs)**.
+During my BSc at UFSCar, I worked on **vehicle routing problems (VRPs)** with a FAPESP undergraduate research scholarship,
+_Heuristics and Metaheuristics for Vehicle Routing Problems_
+([grant 2020/06103-0](https://bv.fapesp.br/pt/bolsas/192623/heuristicas-e-meta-heuristicas-para-problemas-de-roteamento-de-veiculos/),
+August 2020 – January 2023, including an extension), supervised by Prof. Mário César San Felice (UFSCar) together with Prof. Pedro H. D. B. Hokama (UNIFEI).
+This project is concluded.
+
 I implemented heuristics and metaheuristics in Python for several variants of the problem:
 
 - **Capacitated VRP (CVRP):** GRASP with clustering and Variable Neighbourhood Descent (2-opt and 3-opt local search).
